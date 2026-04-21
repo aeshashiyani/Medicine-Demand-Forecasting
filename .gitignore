@@ -1,0 +1,35 @@
+# .NET
+bin/
+obj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Visual Studio
+.vs/
+.vscode/
+*.dbmdl
+
+# Rider
+.idea/
+
+# Publish output
+wwwroot/dist/
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Logs
+*.log
+
+# Resharper
+_ReSharper*/
+
+# NuGet
+*.nupkg
+
+# Others
+*.pid
+*.seed
